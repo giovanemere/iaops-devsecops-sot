@@ -1,0 +1,28 @@
+site_name: IAOPS/DevSecOps Blueprints
+site_description: Flujos y capacidades IAOPS/DevSecOps (TechDocs)
+docs_dir: docs
+nav:
+  - Overview (Mapa): index.md
+  - Hilo conductor:
+      - Versionamiento: versionamiento/index.md
+      - Artefactos: artefactos/index.md
+      - Manejo de Imágenes:
+          - (1/3) Estrategia: manejo-imagenes/estrategia.md
+          - (2/3) Seguridad y escaneo: manejo-imagenes/seguridad-escaneo.md
+          - (3/3) Operación: manejo-imagenes/operacion.md
+  - Capacidades (según mapa):
+      - IaC: iac/index.md
+      - Despliegues: despliegues/index.md
+      - Seguridad: seguridad/index.md
+      - Mobile: mobile/index.md
+      - Pruebas: pruebas/index.md
+      - Data (BD): data/index.md
+      - Desarrollo: desarrollo/index.md
+      - Observabilidad: observabilidad/index.md
+plugins:
+  - techdocs-core
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables

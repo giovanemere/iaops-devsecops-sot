@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: iaops-devsecops-blueprints
+  title: IAOPS/DevSecOps Blueprints
+  description: Blueprints y flujos end-to-end (IaC, despliegues, seguridad, pruebas, data, observabilidad) con hilo Versionamiento → Artefactos → Manejo de Imágenes.
+  tags:
+    - iaops
+    - devsecops
+    - blueprints
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: documentation
+  lifecycle: production
+  owner: group:default/coe-platform

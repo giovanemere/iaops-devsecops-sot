@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: iaops-devsecops-training
+  title: IAOPS/DevSecOps Training
+  description: Ruta de aprendizaje (Junior/Intermedio/Pro).
+  tags: [iaops, devsecops, training]
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+spec:
+  type: documentation
+  lifecycle: production
+  owner: group:default/coe-platform

@@ -1,0 +1,13 @@
+site_name: IAOPS/DevSecOps Tooling
+docs_dir: docs
+nav:
+  - Inicio: index.md
+  - Tooling-as-a-Service: taas.md
+  - Tools study: tools-study.md
+plugins:
+  - techdocs-core
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables

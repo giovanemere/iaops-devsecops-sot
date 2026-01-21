@@ -1,0 +1,14 @@
+site_name: IAOPS/DevSecOps Training
+docs_dir: docs
+nav:
+  - Inicio: index.md
+  - Junior: junior.md
+  - Intermedio: intermedio.md
+  - Pro: pro.md
+plugins:
+  - techdocs-core
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables

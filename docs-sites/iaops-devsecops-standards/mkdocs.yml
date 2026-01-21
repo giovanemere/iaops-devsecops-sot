@@ -1,0 +1,23 @@
+site_name: IAOPS/DevSecOps Standards
+docs_dir: docs
+nav:
+  - Inicio: index.md
+  - ADS:
+      - Naming repos ADS: ads-naming/index.md
+  - Versionamiento:
+      - Estándar de Git: git-versioning/index.md
+  - TechDocs:
+      - Prerrequisitos y checklist: techdocs/index.md
+  - Integraciones:
+      - GitHub (discovery): integrations/github.md
+      - Azure DevOps (discovery): integrations/azure-devops.md
+  - Operación del Portal:
+      - Feature Flags (GitOps): feature-flags/index.md
+      - Tech Radar (gobierno): tech-radar/index.md
+plugins:
+  - techdocs-core
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
